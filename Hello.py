@@ -1,9 +1,4 @@
-print("Hello,Git")
-def add(a, b): return a + b
-def add(a, b): return a + b
-def add(a, b):return a+b
-def add(a,b): return a+b
-def add(a,b): returna+b
-# work in progress
-# work in progress
-# work in progress
+def add(a, b):
+    return a + b
+
+print("Addition =", add(10, 20))
